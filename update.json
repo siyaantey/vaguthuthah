@@ -1,9 +1,9 @@
 {
-  "versionCode": 29,
-  "versionName": "29.0",
+  "versionCode": 30,
+  "versionName": "30.0",
   "apk": "Vaguthuthah.apk",
-  "notes_en": "• New: Sound by place (in Alarms). Ring, vibrate or silent at home, office or anywhere you save. Found by Wi-Fi first, then GPS. Prayer-time auto silent still comes first.",
-  "notes_dv": "• އައު: ތަނަށް ބަލައި އަޑު (އެލާމް ޕޭޖުގައި). ގެ، އޮފީސް ނުވަތަ ސޭވްކުރާ ތަނަކަށް ރިންގް، ވައިބްރޭޓް ނުވަތަ ސައިލެންޓް. ފުރަތަމަ ވައިފައިން، ނެތިއްޖެނަމަ ޖީޕީއެސްއިން. ނަމާދު ވަގުތު އޮޓޯ ސައިލެންޓް ކުރިއަށް.",
+  "notes_en": "• Fixed: Ring for a place didn't work when the phone was on silent / Do Not Disturb\n• New \"Check now\" button in Sound by place shows the Wi-Fi, the place and the sound it set",
+  "notes_dv": "• ރަނގަޅުކުރެވުނު: ފޯނު ސައިލެންޓް / Do Not Disturb ގައި ހުރިއިރު ތަނަށް ރިންގް ނުވާ މައްސަލަ\n• \"މިހާރު ބަލާ\" ބަޓަން: ވައިފައި، ތަން އަދި އަޑު ދައްކައިދޭ",
   "holidays": [],
   "not_holidays": []
 }
