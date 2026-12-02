@@ -1,9 +1,9 @@
 {
-  "versionCode": 28,
-  "versionName": "28.0",
+  "versionCode": 29,
+  "versionName": "29.0",
   "apk": "Vaguthuthah.apk",
-  "notes_en": "• Fixed: hours, minutes and seconds labels under the countdown were in the wrong order in Dhivehi",
-  "notes_dv": "• ރަނގަޅުކުރެވުނު: ކައުންޓްޑައުން ދަށުގައިވާ ގަޑިއިރު، މިނިޓު، ސިކުންތު ތަރުތީބު",
+  "notes_en": "• New: Sound by place (in Alarms). Ring, vibrate or silent at home, office or anywhere you save. Found by Wi-Fi first, then GPS. Prayer-time auto silent still comes first.",
+  "notes_dv": "• އައު: ތަނަށް ބަލައި އަޑު (އެލާމް ޕޭޖުގައި). ގެ، އޮފީސް ނުވަތަ ސޭވްކުރާ ތަނަކަށް ރިންގް، ވައިބްރޭޓް ނުވަތަ ސައިލެންޓް. ފުރަތަމަ ވައިފައިން، ނެތިއްޖެނަމަ ޖީޕީއެސްއިން. ނަމާދު ވަގުތު އޮޓޯ ސައިލެންޓް ކުރިއަށް.",
   "holidays": [],
   "not_holidays": []
 }
