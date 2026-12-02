@@ -1,9 +1,9 @@
 {
-  "versionCode": 30,
-  "versionName": "30.0",
+  "versionCode": 31,
+  "versionName": "31.0",
   "apk": "Vaguthuthah.apk",
-  "notes_en": "• Fixed: Ring for a place didn't work when the phone was on silent / Do Not Disturb\n• New \"Check now\" button in Sound by place shows the Wi-Fi, the place and the sound it set",
-  "notes_dv": "• ރަނގަޅުކުރެވުނު: ފޯނު ސައިލެންޓް / Do Not Disturb ގައި ހުރިއިރު ތަނަށް ރިންގް ނުވާ މައްސަލަ\n• \"މިހާރު ބަލާ\" ބަޓަން: ވައިފައި، ތަން އަދި އަޑު ދައްކައިދޭ",
+  "notes_en": "• \"Sound by place\" removed\n• Auto silent still turns the sound back on reliably after each prayer",
+  "notes_dv": "• \"ތަނަށް ބަލައި އަޑު\" ނަގާލެވިއްޖެ\n• ކޮންމެ ނަމާދަކަށް ފަހު އޮޓޯ ސައިލެންޓުން އަނބުރާ އަޑު ރަނގަޅަށް ލިބޭނެ",
   "holidays": [],
   "not_holidays": []
 }
