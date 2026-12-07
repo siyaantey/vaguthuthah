@@ -1,9 +1,9 @@
 {
-  "versionCode": 31,
-  "versionName": "31.0",
+  "versionCode": 36,
+  "versionName": "36.0",
   "apk": "Vaguthuthah.apk",
-  "notes_en": "• \"Sound by place\" removed\n• Auto silent still turns the sound back on reliably after each prayer",
-  "notes_dv": "• \"ތަނަށް ބަލައި އަޑު\" ނަގާލެވިއްޖެ\n• ކޮންމެ ނަމާދަކަށް ފަހު އޮޓޯ ސައިލެންޓުން އަނބުރާ އަޑު ރަނގަޅަށް ލިބޭނެ",
+  "notes_en": "• New Prayer tab: wudu, adhan, how to pray and dhikr after prayer (from Thazkeeran's book), with a dhikr counter and reminder\n• Widget font option: use your phone's font\n• Many Dhivehi text corrections",
+  "notes_dv": "• އައު ނަމާދު ޓެބް: ވުޟޫ، ބަންގި، ނަމާދުކުރާނެ ގޮތް އަދި ނަމާދަށްފަހު ޛިކުރު (ތަޛްކީރާންގެ ފޮތުން)، ޛިކުރު ގުނާ ކައުންޓަރާއި ހަނދާންކޮށްދިނުން\n• ވިޖެޓަށް ފޯނުގެ ފޮންޓު ބޭނުންކުރެވޭނެ\n• ދިވެހި ލިޔުންތަކުގައި ގިނަ ރަނގަޅުކުރުންތައް",
   "holidays": [],
   "not_holidays": []
 }
