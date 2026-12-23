@@ -1,9 +1,9 @@
 {
-  "versionCode": 52,
-  "versionName": "52.0",
+  "versionCode": 55,
+  "versionName": "55.0",
   "apk": "Vaguthuthah.apk",
-  "notes_en": "• New prayer guide book in the Prayer tab, with corrected meanings\n• Next-prayer notification and travel mode (finds the nearest island)\n• Dark mode fixed on every screen\n• Qibla degrees, About page and Dhivehi text corrections",
-  "notes_dv": "• ނަމާދު ޓެބްގައި އައު ނަމާދު ފޮތް، ރަނގަޅުކުރެވިފައިވާ މާނަތަކާއެކު\n• ދެން އަންނަ ނަމާދުގެ ނޮޓިފިކޭޝަން އަދި ދަތުރު މޯޑް (ކައިރި ރަށް ހޯދައިދޭ)\n• ޑާކް މޯޑް ހުރިހާ ސްކްރީނެއްގައި ރަނގަޅުކުރެވިއްޖެ\n• ޤިބްލަ ޑިގްރީ، އެބައުޓް ޞަފްޙާ އަދި ދިވެހި ލިޔުންތައް ރަނގަޅުކުރެވިއްޖެ",
+  "notes_en": "• New app logo\n• Location now works on more phones (Samsung)\n• Test adhan can be stopped; notification Stop button fixed\n• Small fixes",
+  "notes_dv": "• އައު ލޯގޯ\n• ގިނަ ފޯނުތަކުގައި (ސެމްސަންގް) ލޮކޭޝަން ރަނގަޅަށް މަސައްކަތްކުރޭ\n• ޓެސްޓު ބަންގި ހުއްޓާލެވޭ، ނޮޓިފިކޭޝަންގެ ހުއްޓާލާ ބަޓަން ރަނގަޅުކުރެވިއްޖެ\n• ކުދި ރަނގަޅުކުރުންތައް",
   "holidays": [],
   "not_holidays": []
 }
