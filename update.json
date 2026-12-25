@@ -1,9 +1,368 @@
 {
-  "versionCode": 55,
-  "versionName": "55.0",
+  "versionCode": 57,
+  "versionName": "57.0",
   "apk": "Vaguthuthah.apk",
-  "notes_en": "• New app logo\n• Location now works on more phones (Samsung)\n• Test adhan can be stopped; notification Stop button fixed\n• Small fixes",
-  "notes_dv": "• އައު ލޯގޯ\n• ގިނަ ފޯނުތަކުގައި (ސެމްސަންގް) ލޮކޭޝަން ރަނގަޅަށް މަސައްކަތްކުރޭ\n• ޓެސްޓު ބަންގި ހުއްޓާލެވޭ، ނޮޓިފިކޭޝަންގެ ހުއްޓާލާ ބަޓަން ރަނގަޅުކުރެވިއްޖެ\n• ކުދި ރަނގަޅުކުރުންތައް",
+  "notes_en": "• Adhan now plays on time\n• Jumu'ah fixed at 12:35\n• Improved Qibla compass\n• Iqamah times and notification\n• New adhan: Sheikh Abdul Basit\n• Text size, Quick Settings tile\n• Final 2027 academic calendar",
+  "notes_dv": "• ބަންގި ވަގުތަށް ޖެހޭ ގޮތަށް ރަނގަޅުކުރެވިއްޖެ\n• ހުކުރު ނަމާދު 12:35\n• ޤިބުލަ ކޮމްޕަސް ރަނގަޅުކުރެވިއްޖެ\n• ޤަމަތް ދޭ ވަގުތާއި ނޮޓިފިކޭޝަން\n• އާ ބަންގި: ޝައިޚް ޢަބްދުލް ބާސިޠް\n• ލިޔުމުގެ ސައިޒު، ކުއިކް ސެޓިންގްސް ޓައިލް\n• 2027 ގެ ފައިނަލް އެކަޑެމިކް ކެލެންޑަރު",
   "holidays": [],
-  "not_holidays": []
+  "not_holidays": [],
+  "academic": {
+    "source": "Ministry of Education, Maldives — www.moe.gov.mv/dv/academic-calendar (2027: final version, 17 December 2026)",
+    "officialHolidayYears": [
+      2027
+    ],
+    "tentativeYears": [],
+    "events": [
+      {
+        "start": "2027-01-01",
+        "end": "2027-01-01",
+        "type": "holiday",
+        "en": "New Year 2027",
+        "dv": "މީލާދީ އައު އަހަރު 2027"
+      },
+      {
+        "start": "2027-01-13",
+        "end": "2027-01-13",
+        "type": "other",
+        "en": "Teachers' Reporting Day 2027",
+        "dv": "ޓީޗަރުން ރިޕޯޓުކުރާ ދުވަސް 2027"
+      },
+      {
+        "start": "2027-01-17",
+        "end": "2027-01-17",
+        "type": "other",
+        "en": "Beginning of Academic Year 2027",
+        "dv": "ދިރާސީ އައު އަހަރުގެ ކިޔެވުން ފެށުން 2027"
+      },
+      {
+        "start": "2027-01-17",
+        "end": "2027-07-15",
+        "type": "term",
+        "en": "First Term 2027",
+        "dv": "ފުރަތަމަ ޓާމް 2027"
+      },
+      {
+        "start": "2027-01-31",
+        "end": "2027-01-31",
+        "type": "other",
+        "en": "Beginning of AL Batch 2027 (B-27)",
+        "dv": "އޭލެވެލް ބެޗް 2027 (ބީ-27) ގެ ކިޔެވުން ފެށުން"
+      },
+      {
+        "start": "2027-02-04",
+        "end": "2027-02-04",
+        "type": "holiday",
+        "en": "Opening of the People's Majlis",
+        "dv": "ރައްޔިތުންގެ މަޖިލިސް ހުޅުވޭ ދުވަސް"
+      },
+      {
+        "start": "2027-02-08",
+        "end": "2027-02-08",
+        "type": "holiday",
+        "en": "First of Ramadan",
+        "dv": "ރަމަޟާން މަހުގެ ފުރަތަމަ ދުވަސް"
+      },
+      {
+        "start": "2027-02-21",
+        "end": "2027-02-25",
+        "type": "other",
+        "en": "Professional Development Days",
+        "dv": "ފަންނީ ތަރައްޤީގެ ދުވަސްތައް (ޕީ.ޑީ)"
+      },
+      {
+        "start": "2027-02-26",
+        "end": "2027-03-07",
+        "type": "holiday",
+        "en": "Last 10 Days of Ramadan",
+        "dv": "ރަމަޟާން މަހުގެ ފަހު ދިހައިގެ ބަންދު"
+      },
+      {
+        "start": "2027-03-09",
+        "end": "2027-03-09",
+        "type": "holiday",
+        "en": "Eid-al-Fitr",
+        "dv": "ފިޠުރު ޢީދު ދުވަސް"
+      },
+      {
+        "start": "2027-03-10",
+        "end": "2027-03-11",
+        "type": "holiday",
+        "en": "On the occasion of Eid-al-Fitr",
+        "dv": "ފިޠުރު ޢީދުގެ މުނާސަބަތުގައި ދެވޭ ބަންދު"
+      },
+      {
+        "start": "2027-04-01",
+        "end": "2027-04-15",
+        "type": "exam",
+        "en": "Gr. 11 (B-26) Mock & Gr. 12 Term Exam",
+        "dv": "ގްރޭޑް 11 (ބީ-26) ގެ މޮކް އަދި ގްރޭޑް 12 ގެ ޓާމް އިމްތިޙާނު"
+      },
+      {
+        "start": "2027-04-22",
+        "end": "2027-04-22",
+        "type": "other",
+        "en": "Professional Development Day",
+        "dv": "ފަންނީ ތަރައްޤީގެ ދުވަސް (ޕީ.ޑީ)"
+      },
+      {
+        "start": "2027-05-01",
+        "end": "2027-05-01",
+        "type": "holiday",
+        "en": "Labour Day",
+        "dv": "މަސައްކަތްތެރިންގެ ދުވަސް"
+      },
+      {
+        "start": "2027-05-09",
+        "end": "2027-06-10",
+        "type": "other",
+        "en": "School Transfer Period 1",
+        "dv": "ސްކޫލް ބަދަލުކުރުމުގެ މުއްދަތު 1"
+      },
+      {
+        "start": "2027-05-10",
+        "end": "2027-05-10",
+        "type": "other",
+        "en": "Children's Day",
+        "dv": "ކުޑަކުދިންގެ ދުވަސް"
+      },
+      {
+        "start": "2027-05-16",
+        "end": "2027-05-16",
+        "type": "holiday",
+        "en": "Hajj Day",
+        "dv": "ޙައްޖު ދުވަސް"
+      },
+      {
+        "start": "2027-05-16",
+        "end": "2027-05-22",
+        "type": "break",
+        "en": "First Term Mid-Break",
+        "dv": "ފުރަތަމަ ޓާމުގެ މިޑް-ބްރޭކް (މެދު ބަންދު)"
+      },
+      {
+        "start": "2027-05-17",
+        "end": "2027-05-17",
+        "type": "holiday",
+        "en": "Eid-al-Adha",
+        "dv": "އަޟްޙާ ޢީދު ދުވަސް"
+      },
+      {
+        "start": "2027-05-18",
+        "end": "2027-05-20",
+        "type": "holiday",
+        "en": "On the occasion of Eid-al-Adha",
+        "dv": "އަޟްޙާ ޢީދުގެ މުނާސަބަތުގައި ދެވޭ ބަންދު"
+      },
+      {
+        "start": "2027-06-06",
+        "end": "2027-06-06",
+        "type": "holiday",
+        "en": "Islamic New Year 1449",
+        "dv": "އިސްލާމީ އައު އަހަރު 1449"
+      },
+      {
+        "start": "2027-06-12",
+        "end": "2027-06-14",
+        "type": "other",
+        "en": "Camps and Activities (KS1-KS4)",
+        "dv": "ކޭމްޕުތަކާއި ހަރަކާތްތައް (ކީ-ސްޓޭޖް 1 އިން 4 އަށް)"
+      },
+      {
+        "start": "2027-06-29",
+        "end": "2027-07-10",
+        "type": "exam",
+        "en": "First Term Exam",
+        "dv": "ފުރަތަމަ ޓާމުގެ އިމްތިޙާނު"
+      },
+      {
+        "start": "2027-07-04",
+        "end": "2027-08-31",
+        "type": "other",
+        "en": "New Admission - LKG & Gr. 1",
+        "dv": "އަލަށް ވައްދާ ދަރިވަރުންގެ ފުރުޞަތު - އެލް.ކޭ.ޖީ އަދި ގްރޭޑް 1"
+      },
+      {
+        "start": "2027-07-15",
+        "end": "2027-07-15",
+        "type": "other",
+        "en": "End of First Term 2027",
+        "dv": "ފުރަތަމަ ޓާމުގެ ކިޔެވުން ނިމުން 2027"
+      },
+      {
+        "start": "2027-07-16",
+        "end": "2027-07-31",
+        "type": "break",
+        "en": "First Term Holidays",
+        "dv": "ފުރަތަމަ ޓާމުގެ ބޮޑުބަންދު"
+      },
+      {
+        "start": "2027-07-26",
+        "end": "2027-07-26",
+        "type": "holiday",
+        "en": "Independence Day",
+        "dv": "މިނިވަން ދުވަސް"
+      },
+      {
+        "start": "2027-07-27",
+        "end": "2027-07-27",
+        "type": "holiday",
+        "en": "On the occasion of Independence Day",
+        "dv": "މިނިވަން ދުވަހުގެ މުނާސަބަތުގައި ދެވޭ ބަންދު"
+      },
+      {
+        "start": "2027-08-01",
+        "end": "2027-08-01",
+        "type": "other",
+        "en": "Beginning of Second Term 2027",
+        "dv": "ދެވަނަ ޓާމުގެ ކިޔެވުން ފެށުން 2027"
+      },
+      {
+        "start": "2027-08-01",
+        "end": "2027-12-09",
+        "type": "term",
+        "en": "Second Term 2027",
+        "dv": "ދެވަނަ ޓާމް 2027"
+      },
+      {
+        "start": "2027-08-03",
+        "end": "2027-08-03",
+        "type": "holiday",
+        "en": "National Day",
+        "dv": "ޤައުމީ ދުވަސް"
+      },
+      {
+        "start": "2027-08-14",
+        "end": "2027-08-14",
+        "type": "holiday",
+        "en": "Prophet Muhammad's (SAW) Birthday",
+        "dv": "ކީރިތި ރަސޫލާ (ޞައްލަﷲ ޢަލައިހި ވަސައްލަމަ) ގެ ޢީދު މީލާދު"
+      },
+      {
+        "start": "2027-08-26",
+        "end": "2027-09-09",
+        "type": "exam",
+        "en": "Gr. 10 Mock Exam",
+        "dv": "ގްރޭޑް 10 ގެ މޮކް އިމްތިޙާނު"
+      },
+      {
+        "start": "2027-08-26",
+        "end": "2027-09-09",
+        "type": "exam",
+        "en": "Gr. 11 (B-27) & Gr. 12 Mock Exam",
+        "dv": "ގްރޭޑް 11 (ބީ-27) އަދި ގްރޭޑް 12 ގެ މޮކް އިމްތިޙާނު"
+      },
+      {
+        "start": "2027-09-03",
+        "end": "2027-09-03",
+        "type": "holiday",
+        "en": "The Day Maldives Embraced Islam",
+        "dv": "ދިވެހިރާއްޖެ އިސްލާމްވި ދުވަސް"
+      },
+      {
+        "start": "2027-09-19",
+        "end": "2027-09-25",
+        "type": "break",
+        "en": "Second Term Mid-Break",
+        "dv": "ދެވަނަ ޓާމުގެ މިޑް-ބްރޭކް (މެދު ބަންދު)"
+      },
+      {
+        "start": "2027-10-05",
+        "end": "2027-10-05",
+        "type": "other",
+        "en": "Teachers' Day",
+        "dv": "މުދައްރިސުންގެ ދުވަސް"
+      },
+      {
+        "start": "2027-10-10",
+        "end": "2027-11-09",
+        "type": "other",
+        "en": "School Transfer Period 2",
+        "dv": "ސްކޫލް ބަދަލުކުރުމުގެ މުއްދަތު 2"
+      },
+      {
+        "start": "2027-10-24",
+        "end": "2027-11-09",
+        "type": "exam",
+        "dv": "ނޭޝަނަލް އެސެސްމަންޓް އޮފް ލާނިންގ އައުޓްކަމްސް (NALO) - ކީ-ސްޓޭޖް 3",
+        "en": "NALO (KS 3)"
+      },
+      {
+        "start": "2027-11-01",
+        "end": "2027-11-10",
+        "type": "other",
+        "dv": "ސްކޫލް ސެލްފް އިވެލުއޭޝަން (SSE)",
+        "en": "School Self Evaluation (SSE)"
+      },
+      {
+        "start": "2027-11-03",
+        "end": "2027-11-03",
+        "type": "holiday",
+        "en": "Victory Day",
+        "dv": "ނަޞްރުގެ ދުވަސް"
+      },
+      {
+        "start": "2027-11-04",
+        "end": "2027-11-04",
+        "type": "other",
+        "en": "Professional Development Day",
+        "dv": "ފަންނީ ތަރައްޤީގެ ދުވަސް (ޕީ.ޑީ)"
+      },
+      {
+        "start": "2027-11-07",
+        "end": "2027-11-30",
+        "type": "exam",
+        "en": "National Curriculum Assessment",
+        "dv": "ޤައުމީ މަންހަޖުގެ ވަޒަންކުރުން (އެސެސްމަންޓް)"
+      },
+      {
+        "start": "2027-11-11",
+        "end": "2027-11-11",
+        "type": "holiday",
+        "en": "Republic Day",
+        "dv": "ޖުމްހޫރީ ދުވަސް"
+      },
+      {
+        "start": "2027-11-23",
+        "end": "2027-12-04",
+        "type": "exam",
+        "en": "Second Term Exam",
+        "dv": "ދެވަނަ ޓާމުގެ އިމްތިޙާނު"
+      },
+      {
+        "start": "2027-12-09",
+        "end": "2027-12-09",
+        "type": "other",
+        "en": "End of Second Term 2027",
+        "dv": "ދެވަނަ ޓާމުގެ ކިޔެވުން ނިމުން 2027"
+      },
+      {
+        "start": "2027-12-10",
+        "end": "2028-01-04",
+        "type": "break",
+        "en": "Second Term Holidays",
+        "dv": "ދެވަނަ ޓާމުގެ ބޮޑުބަންދު (އަހަރީ ބަންދު)"
+      },
+      {
+        "start": "2028-01-01",
+        "end": "2028-01-01",
+        "type": "holiday",
+        "dv": "މީލާދީ އައު އަހަރު 2028",
+        "en": "New Year 2028"
+      },
+      {
+        "start": "2028-01-05",
+        "end": "2028-01-05",
+        "type": "other",
+        "dv": "ޓީޗަރުން ރިޕޯޓުކުރާ ދުވަސް 2028",
+        "en": "Teachers' Reporting Day 2028"
+      },
+      {
+        "start": "2028-01-09",
+        "end": "2028-01-09",
+        "type": "other",
+        "dv": "ދިރާސީ އައު އަހަރުގެ ކިޔެވުން ފެށުން 2028",
+        "en": "Beginning of Academic Year 2028"
+      }
+    ]
+  }
 }
