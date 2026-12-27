@@ -1,9 +1,9 @@
 {
-  "versionCode": 58,
-  "versionName": "58.0",
+  "versionCode": 59,
+  "versionName": "59.0",
   "apk": "Vaguthuthah.apk",
-  "notes_en": "• Iqamah notification: a short pop-up, no sound\n• Before-prayer reminder is now a normal pop-up\n• The adhan no longer starts late when you open the app\n• Adhan now plays on time; Jumu'ah at 12:35\n• Improved Qibla compass; new adhan: Sheikh Abdul Basit",
-  "notes_dv": "• ޤަމަތް ދޭ ވަގުތު ކުރު ނޮޓިފިކޭޝަނެއް (އަޑެއް ނެތި)\n• ނަމާދުގެ ކުރިން ހަނދާންކޮށްދޭ ނޮޓިފިކޭޝަން ރަނގަޅުކުރެވިއްޖެ\n• އެޕް ހުޅުވާއިރު ބަންގި ފަހުން ޖެހުން ހުއްޓުވިއްޖެ\n• ބަންގި ވަގުތަށް ޖެހޭ، ހުކުރު ނަމާދު 12:35\n• ޤިބުލަ ކޮމްޕަސް ރަނގަޅުކުރެވިއްޖެ، އާ ބަންގި: ޝައިޚް ޢަބްދުލް ބާސިޠް",
+  "notes_en": "• Iqamah: a normal notification that follows your phone's ring/vibrate/silent mode\n• Notifications remove themselves after a while\n• Friday: Jumu'ah prayer 12:35 shown under Dhuhr\n• Friday: phone goes silent before Jumu'ah (adjustable)\n• Home tiles: On / Off text",
+  "notes_dv": "• ޤަމަތް ދޭ ވަގުތު: ފޯނުގެ މޯޑާ އެއްގޮތަށް ނޯމަލް ނޮޓިފިކޭޝަނެއް\n• ނޮޓިފިކޭޝަންތައް ކޮންމެވެސް ވަގުތަކުން ފޮހެވޭނެ\n• ހުކުރު ދުވަހު މެންދުރުގެ ދަށުން ހުކުރު ނަމާދު 12:35\n• ހުކުރު ނަމާދުގެ ކުރިން ފޯނު ސައިލެންޓްވާނެ (ބަދަލުކުރެވޭނެ)\n• ހޯމް ޓައިލްތައް: ހުޅުވިފަ / ބަންދު",
   "holidays": [],
   "not_holidays": [],
   "academic": {
