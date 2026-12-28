@@ -1,9 +1,9 @@
 {
-  "versionCode": 59,
-  "versionName": "59.0",
+  "versionCode": 67,
+  "versionName": "67.0",
   "apk": "Vaguthuthah.apk",
-  "notes_en": "• Iqamah: a normal notification that follows your phone's ring/vibrate/silent mode\n• Notifications remove themselves after a while\n• Friday: Jumu'ah prayer 12:35 shown under Dhuhr\n• Friday: phone goes silent before Jumu'ah (adjustable)\n• Home tiles: On / Off text",
-  "notes_dv": "• ޤަމަތް ދޭ ވަގުތު: ފޯނުގެ މޯޑާ އެއްގޮތަށް ނޯމަލް ނޮޓިފިކޭޝަނެއް\n• ނޮޓިފިކޭޝަންތައް ކޮންމެވެސް ވަގުތަކުން ފޮހެވޭނެ\n• ހުކުރު ދުވަހު މެންދުރުގެ ދަށުން ހުކުރު ނަމާދު 12:35\n• ހުކުރު ނަމާދުގެ ކުރިން ފޯނު ސައިލެންޓްވާނެ (ބަދަލުކުރެވޭނެ)\n• ހޯމް ޓައިލްތައް: ހުޅުވިފަ / ބަންދު",
+  "notes_en": "• After the adhan: countdown to the congregation, then a 'started' notice, then the next prayer\n• Friday: countdown to Jumu'ah 12:35\n• Widget text size setting (Settings → Widgets)\n• New widget: calendar and clock for small screens\n• Widget previews in the widget list",
+  "notes_dv": "• ބަންގިއަށް ފަހު ޖަމާއަތް ފެށެން ބާކީ ވަގުތު، ފެށުނީމަ ނޮޓިފިކޭޝަނެއް، ދެން ދެން އޮތް ނަމާދު\n• ހުކުރު ދުވަހު ހުކުރު ނަމާދު ފެށެން ބާކީ ވަގުތު\n• ވިޖެޓުގެ ލިޔުމުގެ ސައިޒު (ސެޓިންގްސް)\n• އާ ވިޖެޓު: ކުޑަ ސްކްރީނަށް ކަލަންޑަރާއި ގަޑި\n• ވިޖެޓު ހޮވާއިރު ވިޖެޓުގެ ފޮޓޯ",
   "holidays": [],
   "not_holidays": [],
   "academic": {
