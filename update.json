@@ -1,9 +1,9 @@
 {
-  "versionCode": 67,
-  "versionName": "67.0",
+  "versionCode": 78,
+  "versionName": "78.0",
   "apk": "Vaguthuthah.apk",
-  "notes_en": "• After the adhan: countdown to the congregation, then a 'started' notice, then the next prayer\n• Friday: countdown to Jumu'ah 12:35\n• Widget text size setting (Settings → Widgets)\n• New widget: calendar and clock for small screens\n• Widget previews in the widget list",
-  "notes_dv": "• ބަންގިއަށް ފަހު ޖަމާއަތް ފެށެން ބާކީ ވަގުތު، ފެށުނީމަ ނޮޓިފިކޭޝަނެއް، ދެން ދެން އޮތް ނަމާދު\n• ހުކުރު ދުވަހު ހުކުރު ނަމާދު ފެށެން ބާކީ ވަގުތު\n• ވިޖެޓުގެ ލިޔުމުގެ ސައިޒު (ސެޓިންގްސް)\n• އާ ވިޖެޓު: ކުޑަ ސްކްރީނަށް ކަލަންޑަރާއި ގަޑި\n• ވިޖެޓު ހޮވާއިރު ވިޖެޓުގެ ފޮޓޯ",
+  "notes_en": "• New prayer notification: countdown to the prayer, then to the Iqamah (Friday: to Jumu'ah), one alert at Iqamah\n• Small pop-ups that follow the phone's ring / vibrate / silent mode\n• Setup guide on first open (battery, Autostart, pop-ups...)\n• Widget text size setting and a small-screen calendar + clock widget",
+  "notes_dv": "• އާ ނޮޓިފިކޭޝަން: ނަމާދަށް ބާކީ ވަގުތު، ދެން ޤަމަތް ދިނުމަށް ބާކީ ވަގުތު (ހުކުރު ދުވަހު ޚުޠުބާ ފެށެން)، ޤަމަތް ދޭއިރު އެލާޓެއް\n• ފޯނުގެ މޯޑާ އެއްގޮތަށް ކުޑަ ޕޮޕްއަޕް\n• ފުރަތަމަ ހުޅުވާއިރު ސެޓަޕް (ބެޓަރީ، Autostart، ޕޮޕްއަޕް...)\n• ވިޖެޓުގެ ލިޔުމުގެ ސައިޒު އަދި ކުޑަ ސްކްރީނަށް ކަލަންޑަރާއި ގަޑި ވިޖެޓު",
   "holidays": [],
   "not_holidays": [],
   "academic": {
