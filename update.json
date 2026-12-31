@@ -1,9 +1,9 @@
 {
-  "versionCode": 95,
-  "versionName": "95.0",
+  "versionCode": 98,
+  "versionName": "98.0",
   "apk": "Vaguthuthah.apk",
-  "notes_en": "• Adhan pop-up now opens on the lock screen and over other apps (Xiaomi: new setup step)\n• Prayer notification in a smaller, cleaner design with white text\n• Widgets can be made smaller; the text shrinks to fit\n• One sound setting for all prayers\n• Setup asks only the basics first; other permissions when you turn a feature on",
-  "notes_dv": "• ބަންގީގެ ޕޮޕްއަޕް ލޮކް ސްކްރީނުގައާއި އެހެން އެޕްތަކުގެ މައްޗަށް ފެނޭނެ (ޝިއޯމީއަށް އާ ސެޓަޕް)\n• ނަމާދު ވަގުތުގެ ނޮޓިފިކޭޝަން ކުޑަކޮށް، ހުދު ލިޔުމާއެކު\n• ވިޖެޓު ކުޑަކުރެވޭނެ، ލިޔުން ވެސް ކުޑަވާނެ\n• ހުރިހާ ނަމާދަކަށް އެއް އަޑު ސެޓިންގް\n• ސެޓަޕްގައި ފުރަތަމަ ބޭސިކް ކަންތައްތައް، އެހެން ހުއްދަތައް ފީޗަރ ޖައްސާއިރު",
+  "notes_en": "• New: Fajr wake-up alarm (rings before Fajr, also on silent, with snooze)\n• After the Iqamah: 'congregation started' countdown in the notification\n• Skip the next adhan with one tap on the home page\n• Long-press a prayer time to change its sound\n• Share today's prayer times as a picture\n• Ramadan countdown to Imsaak and fast-breaking\n• Prayer times abroad (calculated for your place)\n• Holidays, Fridays and Saturdays in red; smaller adhan notice",
+  "notes_dv": "• އާ: ފަތިހަށް ހޭލުމުގެ އެލާމް (ސައިލެންޓްގައިވެސް، 5 މިނެޓު ފަހުން ޖެއްސޭނެ)\n• ޤަމަތަށްފަހު ނޮޓިފިކޭޝަނުގައި ޖަމާޢަތް ފެށިއްޖެ ކައުންޓްޑައުން\n• ހޯމް ޕޭޖުން ދެން އޮތް ބަންގި ނުގޮވާ ކުރެވޭނެ\n• ނަމާދު ވަގުތަށް ދިގުކޮށް ފިއްތާލުމުން އަޑު ބަދަލުކުރެވޭނެ\n• މިއަދުގެ ނަމާދު ވަގުތުތައް ފޮޓޯއެއްގެ ގޮތުގައި ފޮނުވޭނެ\n• ރަމަޟާނުގައި އިމްސާކާއި ރޯދަ ވީއްލުމަށް ބާކީ ވަގުތު\n• ރާއްޖެއިން ބޭރުގައި ނަމާދު ވަގުތުތައް\n• ބަންދު ދުވަސްތައް ރަތް ކުލައިން؛ ބަންގީގެ ނޮޓިފިކޭޝަން ކުޑަކޮށް",
   "holidays": [],
   "not_holidays": [],
   "academic": {
