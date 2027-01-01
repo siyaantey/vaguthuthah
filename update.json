@@ -1,9 +1,9 @@
 {
-  "versionCode": 98,
-  "versionName": "98.0",
+  "versionCode": 106,
+  "versionName": "106.0",
   "apk": "Vaguthuthah.apk",
-  "notes_en": "• New: Fajr wake-up alarm (rings before Fajr, also on silent, with snooze)\n• After the Iqamah: 'congregation started' countdown in the notification\n• Skip the next adhan with one tap on the home page\n• Long-press a prayer time to change its sound\n• Share today's prayer times as a picture\n• Ramadan countdown to Imsaak and fast-breaking\n• Prayer times abroad (calculated for your place)\n• Holidays, Fridays and Saturdays in red; smaller adhan notice",
-  "notes_dv": "• އާ: ފަތިހަށް ހޭލުމުގެ އެލާމް (ސައިލެންޓްގައިވެސް، 5 މިނެޓު ފަހުން ޖެއްސޭނެ)\n• ޤަމަތަށްފަހު ނޮޓިފިކޭޝަނުގައި ޖަމާޢަތް ފެށިއްޖެ ކައުންޓްޑައުން\n• ހޯމް ޕޭޖުން ދެން އޮތް ބަންގި ނުގޮވާ ކުރެވޭނެ\n• ނަމާދު ވަގުތަށް ދިގުކޮށް ފިއްތާލުމުން އަޑު ބަދަލުކުރެވޭނެ\n• މިއަދުގެ ނަމާދު ވަގުތުތައް ފޮޓޯއެއްގެ ގޮތުގައި ފޮނުވޭނެ\n• ރަމަޟާނުގައި އިމްސާކާއި ރޯދަ ވީއްލުމަށް ބާކީ ވަގުތު\n• ރާއްޖެއިން ބޭރުގައި ނަމާދު ވަގުތުތައް\n• ބަންދު ދުވަސްތައް ރަތް ކުލައިން؛ ބަންގީގެ ނޮޓިފިކޭޝަން ކުޑަކޮށް",
+  "notes_en": "• Qibla compass on the home page (ring turns green when facing the Qibla; tap for the Qibla page)\n• Tap a prayer to change its settings\n• Calendar months slide with the finger\n• Fajr wake-up alarm, congregation countdown, skip the next adhan\n• Share today's prayer times as a picture\n• Holidays in light red; text fixes",
+  "notes_dv": "• ހޯމް ޕޭޖުގައި ޤިބުލަ ކޮމްޕަސް (ޤިބުލައަށް ހުއްޓާ ވަށް ފެހިވާނެ)\n• ނަމާދަކަށް ފިއްތާލުމުން އެ ނަމާދުގެ ސެޓިންގްސް\n• ކަލަންޑަރު އިނގިލިން ކައިރިއަށް ދުއްވޭނެ\n• ފަތިހަށް ހޭލުމުގެ އެލާމް، ޖަމާޢަތުގެ ކައުންޓްޑައުން، ދެން އޮތް ބަންގި ނިއްވާލެވޭނެ\n• މިއަދުގެ ނަމާދު ވަގުތުތައް ފޮޓޯއަކަށް ހަދައި ފޮނުވޭނެ\n• ބަންދު ދުވަސްތައް ލުއި ރަތް ކުލައިން",
   "holidays": [],
   "not_holidays": [],
   "academic": {
