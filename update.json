@@ -1,9 +1,9 @@
 {
-  "versionCode": 106,
-  "versionName": "106.0",
+  "versionCode": 118,
+  "versionName": "118.0",
   "apk": "Vaguthuthah.apk",
-  "notes_en": "• Qibla compass on the home page (ring turns green when facing the Qibla; tap for the Qibla page)\n• Tap a prayer to change its settings\n• Calendar months slide with the finger\n• Fajr wake-up alarm, congregation countdown, skip the next adhan\n• Share today's prayer times as a picture\n• Holidays in light red; text fixes",
-  "notes_dv": "• ހޯމް ޕޭޖުގައި ޤިބުލަ ކޮމްޕަސް (ޤިބުލައަށް ހުއްޓާ ވަށް ފެހިވާނެ)\n• ނަމާދަކަށް ފިއްތާލުމުން އެ ނަމާދުގެ ސެޓިންގްސް\n• ކަލަންޑަރު އިނގިލިން ކައިރިއަށް ދުއްވޭނެ\n• ފަތިހަށް ހޭލުމުގެ އެލާމް، ޖަމާޢަތުގެ ކައުންޓްޑައުން، ދެން އޮތް ބަންގި ނިއްވާލެވޭނެ\n• މިއަދުގެ ނަމާދު ވަގުތުތައް ފޮޓޯއަކަށް ހަދައި ފޮނުވޭނެ\n• ބަންދު ދުވަސްތައް ލުއި ރަތް ކުލައިން",
+  "notes_en": "• Congregation notification shows the Iqamah time\n• Quran verse on the full-screen pop-up\n• Full screen only when the screen is off or locked; a small pop-up while you use the phone\n• Next prayer countdown pops up after the congregation time\n• 10-minute reminder in the new design\n• Calendar: no extra space under shorter months",
+  "notes_dv": "• ޖަމާޢަތުގެ ނޮޓިފިކޭޝަނުގައި އިޤާމަތުގެ ވަގުތު\n• ފުލް-ސްކްރީން ޕޮޕް-އަޕްގައި ޤުރުއާން އާޔަތެއް\n• ސްކްރީން އޮފް ނުވަތަ ލޮކްކޮށްފައި އޮންނައިރު ފުލް-ސްކްރީން، ފޯނު ބޭނުންކުރަމުންދާއިރު ކުޑަ ޕޮޕްއަޕް\n• ޖަމާޢަތުގެ ވަގުތު ނިމުމުން ދެން އޮތް ނަމާދުގެ ކައުންޓްޑައުން\n• 10 މިނެޓު ކުރިން ހަނދާންކޮށްދޭ ނޮޓިފިކޭޝަން އާ ގޮތަށް\n• ކަލަންޑަރުގެ ހުސް ޖާގަ ރަނގަޅުކުރެވިފައި",
   "holidays": [],
   "not_holidays": [],
   "academic": {
